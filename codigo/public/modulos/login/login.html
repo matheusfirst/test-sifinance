@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title> Login</title>
+</head>
+<body>
+    <main class="login-container">
+        <section class="left-half" aria-label="Destaques do SiFinance">
+            <div class="slider">
+                <div class="slider-track">
+                    <article class="slide">
+                        <img src="../../assets/images/manual-calculator.jpg" alt="Mãos usando calculadora sobre documentos e gráficos">
+                        <div class="slide-card">
+                            <h3>Calculadoras</h3>
+                            <p>Calcule juros compostos pelo tempo que quiser informando valor inicial, aporte mensal, 
+                                período anual ou mensal e quantidade de meses ou anos — veja os destaques do valor total final, 
+                                valor total investido e juros total acumulado, além de uma tabela mês a mês com juros de cada mês, 
+                                total investido, total de juros e total acumulado, tudo de forma prática.</p>
+                        </div>
+                    </article>
+
+                    <article class="slide">
+                        <img src="../../assets/images/financial-organization.png" alt="Pessoa organizando anotações, caderno e relatórios na mesa">
+                        <div class="slide-card">
+                            <h3>Orçamento Inteligente</h3>
+                            <p>Defina qualquer valor que deseja orçamentar, compare os dois gráficos de orçamento em uma tabela comparativa, 
+                                escolha qual salvar e organize suas finanças com praticidade,</p>
+                        </div>
+                    </article>
+
+                    <article class="slide">
+                        <img src="../../assets/images/data-analysis.jpg" alt="Pessoa segurando tablet exibindo gráficos financeiros">
+                        <div class="slide-card">
+                            <h3>Minhas Finanças</h3>
+                            <p>Cadastre novas receitas e despesas em segundos e mantenha um histórico completo de todas as suas movimentações, 
+                                sem precisar anotar tudo no papel.</p>
+                        </div>
+                    </article>
+
+                    <article class="slide">
+                        <img src="../../assets/images/trader-graphics.jpg" alt="Gráficos financeiros com linhas e velas em tela escura">
+                        <div class="slide-card">
+                            <h3>Dashboard Inicial</h3>
+                            <p>Centralize o acompanhamento do seu saldo atual, visualize as últimas mudanças do histórico, 
+                                compare receitas e despesas entre períodos e confira gráficos de investimentos em um só lugar 
+                                — tudo de forma prática, sem perder tempo anotando cada detalhe manualmente.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <button type="button" class="slider-arrow prev" aria-label="Slide anterior">&#10094;</button>
+                <button type="button" class="slider-arrow next" aria-label="Próximo slide">&#10095;</button>
+
+                <div class="slider-dots" role="tablist" aria-label="Navegação dos slides">
+                    <button type="button" class="slider-dot active" data-slide="0" aria-label="Slide 1"></button>
+                    <button type="button" class="slider-dot" data-slide="1" aria-label="Slide 2"></button>
+                    <button type="button" class="slider-dot" data-slide="2" aria-label="Slide 3"></button>
+                    <button type="button" class="slider-dot" data-slide="3" aria-label="Slide 4"></button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="right-half">
+            <div class="login-box">
+                <div class="login-header">
+                    <h1>Bem-vindo de volta!</h1>
+                    <p>Insira os seus dados para entrar em sua conta</p>
+                </div>
+
+                <form id="login-form" class="login-form">
+                    <div class="input-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="seu@email.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Senha</label>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+
+                    <div id="login-error" style="display: none; margin-top: 10px;"></div>
+
+                    <button type="submit" class="btn-login">Entrar</button>
+
+                    <p class="signup-redirect">
+                        Não possui uma conta? <a href="../signup/signup.html">Clique aqui para se cadastrar</a>
+                    </p>
+                </form>
+            </div>
+         </section>
+    </main>
+    <script src="login.js"></script>
+</body>
+</html>

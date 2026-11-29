@@ -1,0 +1,120 @@
+    <!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="style-compound.css">
+        <title>Calculadora Juros Compostos</title>
+    </head>
+    <body id="body">
+        <header class="header">
+            <div class="header-container">
+                <a href="../../modulos/home/home.html">
+                    <h1>SiFinance</h1>
+                </a>
+                <div class="header-icons">
+                    <a href="#" onclick="switchTheme()"><svg width="20" height="20" viewBox="0 0 24 24" fill="black">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg></a>
+                    <a href="#">                <svg width="20" height="20" viewBox="0 0 24 24" fill="black">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg></a>
+                    <a href="../../modulos/profile/profile.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="black">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg></a>
+                </div>
+            </div>
+        </header>
+        <nav class="nav" id="main-nav">
+            <aside>
+                <div class="link-container">
+                    <a class="nav-link" href="../../modulos/home/home.html">Dashboard inicial</a>
+                    <a class="nav-link" href="../../modulos/my-finance/myfinance.html">Minhas Finanças</a>
+                    <a class="nav-link" href="#">Alerta de Dívidas</a>
+                    <a class="nav-link" href="../../modulos/orcamento/orcamento.html">Orçamento Inteligente</a>
+                    <a class="nav-link" href="#">Investimentos</a>
+                    <a class="nav-link" href="../../modulos/compound-interest-calculator/compound-calculator.html">Calculadoras</a>
+                </div>
+            </aside>
+        </nav>
+        <div id="icon-nav">
+            <a href="#" onclick="toggleNavBar()"><svg width="36px" height="36px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" version="1.1" fill="none" stroke="#e7e7e7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="m2.75 12.25h10.5m-10.5-4h10.5m-10.5-4h10.5"/></svg></a>
+        </div>
+        <nav class="m-nav toggle-nav" id="mobile-nav">
+            <aside>
+                <div class="link-container">
+                    <a class="nav-link" href="../../modulos/home/home.html">Dashboard inicial</a>
+                    <a class="nav-link" href="../../modulos/my-finance/myfinance.html">Minhas Finanças</a>
+                    <a class="nav-link" href="#">Alerta de Dívidas</a>
+                    <a class="nav-link" href="../../modulos/orcamento/orcamento.html">Orçamento Inteligente</a>
+                    <a class="nav-link" href="#">Investimentos</a>
+                    <a class="nav-link" href="../../modulos/compound-interest-calculator/compound-calculator.html">Calculadoras</a>
+                </div>
+            </aside>
+        </nav>
+        <main class="main">
+            <article id="main-content">
+                <h2>Calculadora de Juros Compostos</h2>
+                <div id="complData">
+                    <p id="date"></p>
+                    <p id="selic"></p>
+                </div>
+                <section class="calculator-form">
+                    <form class="form-test">
+                        <div class="field-flex-column" style="grid-area: field-1;">
+                            <label for="initial-amount">Valor inicial</label>
+                            <div class="input-w-type">
+                                <input type="text" id="initial-amount" class="field-text" placeholder="0,00">
+                            </div>
+                        </div>
+
+                        <div class="field-flex-column" style="grid-area: field-2;">
+                            <label for="tax">Taxa de juros</label>
+                            <div class="input-w-type">
+                                <input type="text" id="tax" class="field-text-dropdown" placeholder="0,00">
+                                <select id="tax-option">
+                                    <option value="ano">Anual</option>
+                                    <option value="mes">Mensal</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field-flex-column" style="grid-area: field-3;">
+                            <label for="monthly-amount">Valor mensal</label>
+                            <div class="input-w-type">
+                                <input type="text" id="monthly-amount" class="field-text" placeholder="0,00">
+                            </div>
+                        </div>
+
+                        <div class="field-flex-column" style="grid-area: field-4;">
+                            <label for="time">Período</label>
+                            <div class="input-w-type">
+                                <input type="text" id="time" class="field-text-dropdown" placeholder="0">
+                                <select id="time-option">
+                                    <option value="ano">Anual</option>
+                                    <option value="mes">Mensal</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-buttons">
+                            <input id="clean-button" type="reset" value="Limpar">
+                            <input id="calc-button" type="submit" value="Calcular">
+                        </div>
+                    </form>
+                </section>
+                <section id="result-area"></section>
+            </article>
+        </main>
+        <footer class="footer">&copy; SiFinance | Todos os direitos reservados.</footer>
+        <script src="../../assets/js/app.js"></script>
+        <script src="../../modulos/compound-interest-calculator/script-compound.js"></script>
+    </body>
+    </html>

@@ -1,0 +1,735 @@
+{
+  "compoundInterestLog": [
+    {
+      "date": "Tue Oct 13 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 0.08333333333333333,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "uoYARSg80NU"
+    },
+    {
+      "date": "Tue Oct 13 2026",
+      "initialAmount": 100,
+      "monthlyAmount": 500,
+      "tax": 1,
+      "taxOption": "ano",
+      "period": 180,
+      "periodOption": "ano",
+      "id": "Lt0BgNbgj08"
+    },
+    {
+      "date": "Tue Oct 13 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "nCEOWQiQlL0"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 540,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 240,
+      "periodOption": "ano",
+      "id": "sd28xaSWrkM"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 0.08333333333333333,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "B1Q-eBIG0Ew"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 0,
+      "monthlyAmount": 0,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 60,
+      "periodOption": "ano",
+      "id": "Z9CEzVNP5V4"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "bLrJlv_AxA8"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "GCavZ_Nzkz8"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "plySTy31PQ8"
+    },
+    {
+      "date": "Fri Oct 30 2026",
+      "initialAmount": 5,
+      "monthlyAmount": 5,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 60,
+      "periodOption": "ano",
+      "id": "7g0brpxX-sM"
+    },
+    {
+      "date": "Sat Oct 31 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "lp5KwxxJrnc"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "forefWJE7fs"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "cOvCq9Zyq5s"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "-3Is09Vcccg"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 0.08333333333333333,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "TfLWLVGyPZ8"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "-Yv2rs3s_Os"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "bc9YaI7ZRsE"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "0hM-Yw5qmto"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "u304rVQCNqw"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "WcNXjo2MCV4"
+    },
+    {
+      "date": "Mon Nov 02 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 1332,
+      "periodOption": "ano",
+      "id": "C0jCcjxehiw"
+    },
+    {
+      "date": "Fri Nov 06 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "MVLw0f_qFBc"
+    },
+    {
+      "date": "Fri Nov 06 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "rsWfxaooB2M"
+    },
+    {
+      "date": "Fri Nov 06 2026",
+      "initialAmount": 10,
+      "monthlyAmount": 10,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 60,
+      "periodOption": "ano",
+      "id": "IFPw32UT3wg"
+    },
+    {
+      "date": "Tue Nov 24 2026",
+      "initialAmount": 1,
+      "monthlyAmount": 1,
+      "tax": 1.1375,
+      "taxOption": "ano",
+      "period": 12,
+      "periodOption": "ano",
+      "id": "8WqmhOfemaQ"
+    }
+  ],
+  "user": [
+    {
+      "fullname": "admin",
+      "username": "admin",
+      "email": "user@email.com",
+      "password": "admin123",
+      "userRegisterDate": "10/31/2026",
+      "id": "2hve5SrL1F4",
+      "budget": {
+        "totalValue": 705,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 12,
+            "fixedCost": 22,
+            "leisure": 15,
+            "knowledge": 23,
+            "investment": 5
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1",
+        "updatedAt": "2026-11-12T16:56:17.839Z"
+      }
+    },
+    {
+      "fullname": "anonimo1234",
+      "username": "anonimo",
+      "email": "anonimo@gmail.com",
+      "password": "12345678",
+      "userRegisterDate": "11/13/2026",
+      "id": "gPkbLuPTX5U",
+      "budget": {
+        "totalValue": 11011,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 12,
+            "fixesCost": 14,
+            "leisure": 18,
+            "knowledge": 16,
+            "investment": 20
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixesCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1",
+        "updatedAt": "2026-11-15T19:24:07.635Z"
+      }
+    },
+    {
+      "fullname": "Anonimo1234",
+      "username": "anonimo1234",
+      "email": "anonimo2@gmail.com",
+      "password": "12345678",
+      "userRegisterDate": "11/15/2026",
+      "id": "y1ZechvMC3M",
+      "budget": {
+        "totalValue": 0,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1"
+      }
+    },
+    {
+      "fullname": "Mateus",
+      "username": "mateus",
+      "email": "mateus@gmail.com",
+      "password": "Mateus",
+      "userRegisterDate": "11/27/2026",
+      "id": "B3YDw15yXq8",
+      "budget": {
+        "totalValue": 0,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1"
+      }
+    },
+    {
+      "fullname": "Andre",
+      "username": "andre",
+      "email": "andre@gmail.com",
+      "password": "andre",
+      "userRegisterDate": "11/28/2026",
+      "id": "gJAtyZWgtYY",
+      "budget": {
+        "totalValue": 0,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1"
+      }
+    },
+    {
+      "fullname": "123",
+      "username": "123",
+      "email": "123@gmail.com",
+      "password": "123",
+      "userRegisterDate": "11/28/2026",
+      "id": "wK6J-H6UCZQ",
+      "budget": {
+        "totalValue": 0,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1"
+      }
+    },
+    {
+      "fullname": "laiz",
+      "username": "laiz",
+      "email": "laiz@gmail.com",
+      "password": "laiz",
+      "userRegisterDate": "11/28/2026",
+      "id": "g431c0sIe7Y",
+      "budget": {
+        "totalValue": 1234,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 12,
+            "fixesCost": 23,
+            "leisure": 42,
+            "knowledge": 14,
+            "investment": 2
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixesCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1",
+        "updatedAt": "2026-11-28T03:11:54.720Z"
+      }
+    },
+    {
+      "fullname": "Alana",
+      "username": "alana",
+      "email": "alana@gmail.com",
+      "password": "alana",
+      "userRegisterDate": "11/28/2026",
+      "id": "yztovw8Knh8",
+      "budget": {
+        "totalValue": 0,
+        "scenarios": {
+          "scenario1": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          },
+          "scenario2": {
+            "otherReserve": 0,
+            "fixedCost": 0,
+            "leisure": 0,
+            "knowledge": 0,
+            "investment": 0
+          }
+        },
+        "officialStatus": "scenario1"
+      }
+    }
+  ],
+  "entry": [
+    {
+      "yearTableId": "u7BVOUatNlI",
+      "revenueExpense": "revenue",
+      "typeEntry": "salary",
+      "description": "tigrinho",
+      "value": "150",
+      "entryDate": "01/08/2026",
+      "registerEntryDate": "00/10/2026",
+      "id": "bOw2HrBGBnI"
+    },
+    {
+      "yearTableId": "u7BVOUatNlI",
+      "revenueExpense": "expense",
+      "typeEntry": "leisure",
+      "description": "tigrinho",
+      "value": "250",
+      "entryDate": "01/21/2026",
+      "registerEntryDate": "00/10/2026",
+      "id": "JVbOkmapUxA"
+    },
+    {
+      "yearTableId": "04eTWQ5KeBE",
+      "revenueExpense": "revenue",
+      "typeEntry": "extra-revenue",
+      "description": "loteria",
+      "value": "1200",
+      "entryDate": "04/10/2025",
+      "registerEntryDate": "00/10/2026",
+      "id": "YZOHpA7Rf7M"
+    },
+    {
+      "yearTableId": "04eTWQ5KeBE",
+      "revenueExpense": "expense",
+      "typeEntry": "automobile",
+      "description": "moto para trabalho",
+      "value": "3200",
+      "entryDate": "08/11/2025",
+      "registerEntryDate": "00/10/2026",
+      "id": "p7AsUISQpg8"
+    },
+    {
+      "yearTableId": "u7BVOUatNlI",
+      "revenueExpense": "revenue",
+      "typeEntry": "extra-revenue",
+      "description": "cassinagem",
+      "value": "2500",
+      "entryDate": "08/10/2026",
+      "registerEntryDate": "00/10/2026",
+      "id": "vjflZP1AKqI"
+    },
+    {
+      "yearTableId": "u7BVOUatNlI",
+      "revenueExpense": "expense",
+      "typeEntry": "investiment",
+      "description": "bitcoin",
+      "value": "500",
+      "entryDate": "09/12/2026",
+      "registerEntryDate": "02/10/2026",
+      "id": "HykYWJDGr3s"
+    },
+    {
+      "yearTableId": "vNDCGQIHbSU",
+      "revenueExpense": "expense",
+      "typeEntry": "leisure",
+      "description": "Aposta",
+      "value": "150",
+      "entryDate": "11/14/2026",
+      "registerEntryDate": "00/10/2026",
+      "id": "3qBH36CTBiY"
+    },
+    {
+      "yearTableId": "vNDCGQIHbSU",
+      "revenueExpense": "revenue",
+      "typeEntry": "extra-revenue",
+      "description": "Aposta",
+      "value": "300",
+      "entryDate": "11/15/2026",
+      "registerEntryDate": "00/10/2026",
+      "id": "aA3kuRUJiEQ"
+    }
+  ],
+  "yearTable": [
+    {
+      "userId": "2hve5SrL1F4",
+      "year": "2025",
+      "months": [
+        [],
+        [],
+        [],
+        [
+          {
+            "month": "apr",
+            "registerEntryId": "kWIUOZoJMJM",
+            "monthId": 4
+          },
+          {
+            "month": "apr",
+            "registerEntryId": "llVqqCH47BY",
+            "monthId": 4
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "id": "04eTWQ5KeBE"
+    },
+    {
+      "userId": "2hve5SrL1F4",
+      "year": "2026",
+      "months": [
+        [
+          {
+            "month": "jan",
+            "registerEntryId": "pvgp-fJem7o",
+            "monthId": 4
+          }
+        ],
+        [],
+        [],
+        [],
+        [
+          {
+            "month": "may",
+            "registerEntryId": "CrlZJQSMN_o",
+            "monthId": 5
+          },
+          {
+            "month": "may",
+            "registerEntryId": "ceKcrzMBdxc",
+            "monthId": 5
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "month": "out",
+            "registerEntryId": "NbtixiN2CZs",
+            "monthId": 4
+          }
+        ],
+        [],
+        []
+      ],
+      "id": "u7BVOUatNlI"
+    },
+    {
+      "userId": "2hve5SrL1F4",
+      "year": "2020",
+      "months": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "id": "3TZ5FMSwH-k"
+    },
+    {
+      "userId": "2hve5SrL1F4",
+      "year": "2024",
+      "months": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "id": "PaJufZEYiKI"
+    },
+    {
+      "userId": null,
+      "year": "2000",
+      "months": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "id": "kU5k1KXz0UI"
+    },
+    {
+      "userId": "2hve5SrL1F4",
+      "year": "1990",
+      "months": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "id": "1meA0S1vzVg"
+    },
+    {
+      "userId": null,
+      "year": "1990",
+      "months": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "id": "AqRqDMIukus"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

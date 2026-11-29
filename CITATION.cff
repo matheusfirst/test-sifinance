@@ -1,0 +1,24 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: SiFinance - Sistema de Gestão Financeira
+abstract: O SiFinance é um sistema desenvolvido para auxiliar na organização e gestão de informações financeiras, oferecendo uma solução computacional para centralizar dados e apoiar o acompanhamento das atividades financeiras. O projeto busca facilitar a visualização e o controle das informações, contribuindo para uma gestão mais organizada e eficiente.
+authors:
+  - family-names: Arce Alves
+    given-names: Mateus
+  - family-names: Lopes de Aquino
+    given-names: Matheus Henrique
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Carneiro Aramuni
+    given-names: João Paulo
+keywords:
+  - gestão financeira
+  - controle financeiro
+  - organização financeira
+  - sistema de informação
+  - finanças
+  - automação
+repository-code: https://github.com/ICEI-PUC-Minas-CC-TI/pmg-cc-2026-2-ti2-6288100-pmg-cc-2026-2-6288100-G5-SiFinance.git
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-07-10
